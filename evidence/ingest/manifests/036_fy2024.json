@@ -1,12 +1,12 @@
 {
  "manifest_version": 1,
- "run_id": "20261123T213345Z",
+ "run_id": "20261130T224517Z",
  "status": "complete",
  "source": {
   "base": "https://api.usaspending.gov",
   "endpoint": "/api/v2/download/transactions/",
-  "file_name": "PrimeTransactionsAndSubawards_2026-11-23_H21M33S46616922.zip",
-  "file_url": "https://files.usaspending.gov/generated_downloads/PrimeTransactionsAndSubawards_2026-11-23_H21M33S46616922.zip"
+  "file_name": "PrimeTransactionsAndSubawards_2026-11-30_H22M45S18895709.zip",
+  "file_url": "https://files.usaspending.gov/generated_downloads/PrimeTransactionsAndSubawards_2026-11-30_H22M45S18895709.zip"
  },
  "request": {
   "filters": {
@@ -82,7 +82,7 @@
   "variant_count": null
  },
  "filter_hash": "2b1b375f635d7291",
- "download_job_created_utc": "20261123T213346Z",
+ "download_job_created_utc": "20261130T224518Z",
  "download_was_cached": false,
  "agency_code": "036",
  "agency_name": "Department of Veterans Affairs",
@@ -91,14 +91,14 @@
   "2023-10-01",
   "2024-09-30"
  ],
- "extracted_utc": "20261123T213345Z",
- "api_last_updated": "11/23/2026",
- "api_count": 3966,
+ "extracted_utc": "20261130T224517Z",
+ "api_last_updated": "11/30/2026",
+ "api_count": 3961,
  "api_count_response": {
-  "calculated_transaction_count": 3966,
+  "calculated_transaction_count": 3961,
   "maximum_transaction_limit": 500000,
   "transaction_rows_gt_limit": false,
-  "calculated_count": 3966,
+  "calculated_count": 3961,
   "spending_level": "transactions",
   "maximum_limit": 500000,
   "rows_gt_limit": false,
@@ -111,37 +111,37 @@
  "download_status": {
   "status": "finished",
   "message": null,
-  "file_name": "PrimeTransactionsAndSubawards_2026-11-23_H21M33S46616922.zip",
-  "file_url": "https://files.usaspending.gov/generated_downloads/PrimeTransactionsAndSubawards_2026-11-23_H21M33S46616922.zip",
-  "total_size": 985.268,
+  "file_name": "PrimeTransactionsAndSubawards_2026-11-30_H22M45S18895709.zip",
+  "file_url": "https://files.usaspending.gov/generated_downloads/PrimeTransactionsAndSubawards_2026-11-30_H22M45S18895709.zip",
+  "total_size": 983.222,
   "total_columns": 415,
-  "total_rows": 4651,
-  "seconds_elapsed": "85.985041"
+  "total_rows": 4646,
+  "seconds_elapsed": "85.036452"
  },
  "zip": {
-  "name": "PrimeTransactionsAndSubawards_2026-11-23_H21M33S46616922.zip",
-  "bytes": 985268,
-  "sha256": "de17c5410b193336a7e3e753318fd4c98d17013d74d4ddae997351413ec6c0d5",
+  "name": "PrimeTransactionsAndSubawards_2026-11-30_H22M45S18895709.zip",
+  "bytes": 983222,
+  "sha256": "1d992b0fd74e1f6db67ea7ae62acf509e63e992713687dd3d04c7e7424612f06",
   "attempts": 1
  },
  "files": [
   {
-   "name": "Contracts_PrimeTransactions_2026-11-23_H21M33S50_1.csv",
-   "bytes": 9481792,
-   "sha256": "8f912e139660d43aab990c31c647f3ebaa04dc2e4efc00ab4dac375eb172925b",
-   "rows": 3966,
+   "name": "Contracts_PrimeTransactions_2026-11-30_H22M45S20_1.csv",
+   "bytes": 9469770,
+   "sha256": "1f83c2a87a488adc954224038ebe5ef44a29142dad75a488dd6d175d1e07ac54",
+   "rows": 3961,
    "kind": "prime_transactions"
   },
   {
-   "name": "Contracts_Subawards_2026-11-23_H21M34S28_1.csv",
+   "name": "Contracts_Subawards_2026-11-30_H22M46S05_1.csv",
    "bytes": 1497740,
-   "sha256": "92a45c193175cfedb74b3659beef20c93eed5b4382fe03947db2d0a60a066825",
+   "sha256": "47969987ebda7484bfe8b2234702d1d1fb5bee6dc2a56733f4116add85b0078b",
    "rows": 856,
    "kind": "subawards"
   }
  ],
- "rows_total": 3966,
+ "rows_total": 3961,
  "rows_subawards": 856,
- "download_total_rows_all_files": 4651,
+ "download_total_rows_all_files": 4646,
  "count_matches": true
 }
