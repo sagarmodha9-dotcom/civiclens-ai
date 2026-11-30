@@ -1,10 +1,10 @@
 {
  "stamp": {
-  "snapshot_version": "unpublished build 2026-11-23T22:12:39+00:00 (ingest run 45270294057)",
-  "snapshot_sha256": "94dbba86f843c7a5",
-  "utc": "2026-11-23T22:14:26+00:00",
-  "commit": "6559fe020f80",
-  "github_run_id": "45277701738",
+  "snapshot_version": "unpublished build 2026-11-30T23:33:01+00:00 (ingest run 46529637581)",
+  "snapshot_sha256": "6f86d6e10485a3b5",
+  "utc": "2026-11-30T23:34:31+00:00",
+  "commit": "9d3f73d7fa42",
+  "github_run_id": "46537778321",
   "params": {
    "baseline_fys": "2022,2023,2024,2025",
    "min_peer_n": 30,
@@ -21,18 +21,18 @@
  "recomputation": [
   {
    "detector": "large_award",
-   "rows_pipeline": 46515,
-   "rows_recomputed": 46515,
-   "rows_compared": 46515,
-   "flagged_pipeline": 153,
-   "flagged_recomputed": 153,
+   "rows_pipeline": 46498,
+   "rows_recomputed": 46498,
+   "rows_compared": 46498,
+   "flagged_pipeline": 151,
+   "flagged_recomputed": 151,
    "flagged_sets_identical": true,
    "status_mismatches": 0,
-   "max_relative_score_diff": 0.0,
+   "max_relative_score_diff": 2.6645352591003757e-15,
    "rows_only_in_pipeline": 0,
    "rows_only_in_recompute": 0,
    "pass": true,
-   "table_rows": 46515,
+   "table_rows": 46498,
    "award_years_with_two_rows": 39
   },
   {
@@ -44,7 +44,7 @@
    "flagged_recomputed": 94,
    "flagged_sets_identical": true,
    "status_mismatches": 0,
-   "max_relative_score_diff": 7.790076068363445e-16,
+   "max_relative_score_diff": 6.502475585573173e-16,
    "rows_only_in_pipeline": 0,
    "rows_only_in_recompute": 0,
    "pass": true
@@ -153,11 +153,11 @@
     ],
     [
      2024,
-     41447792.16
+     0.0
     ],
     [
      2024,
-     0.0
+     41447792.16
     ],
     [
      2025,
