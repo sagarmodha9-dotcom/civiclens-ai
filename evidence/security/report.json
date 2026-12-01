@@ -1,8 +1,8 @@
 {
  "stamp": {
-  "github_run_id": "40214304446",
-  "commit": "a7a1ccee0b35",
-  "utc": "2026-10-25T17:00:13+00:00"
+  "github_run_id": "46651468747",
+  "commit": "30712b83dca1",
+  "utc": "2026-12-01T12:58:45+00:00"
  },
  "gitleaks_findings": 0,
  "pip_audit_packages_audited": 60,
@@ -10,10 +10,10 @@
  "npm_audit": {
   "info": 0,
   "low": 0,
-  "moderate": 0,
+  "moderate": 1,
   "high": 0,
   "critical": 0,
-  "total": 0
+  "total": 1
  },
  "all_scanners_reported": true,
  "pass": true
