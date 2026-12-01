@@ -158,6 +158,11 @@ about $0.65), GitHub Actions (free tier).
 4. Treasury FY2023–FY2026 row counts are 1–6 short of the API count (≤ 0.21%); the dollar deltas sit only on those cells.
 5. FY2026 is preliminary; Databricks Free Edition (no custom catalog); one Fly.io machine (~30 s redeploy gap).
 
+## Feedback
+
+Found a wrong number, a confusing answer, or a question it should handle?
+[Open an issue](https://github.com/sagarmodha9-dotcom/civiclens-ai/issues/new) and include the question you asked.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).

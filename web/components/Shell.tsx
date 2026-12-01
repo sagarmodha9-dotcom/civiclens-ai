@@ -48,6 +48,7 @@ export function Shell({ children, scoped = true }: { children: React.ReactNode; 
           <span>FY2026 is preliminary.</span>
           <span>Anomalies are statistical comparisons, not findings of wrongdoing.</span>
           <a className="link" href="https://github.com/sagarmodha9-dotcom/civiclens-ai" target="_blank" rel="noreferrer">Source code</a>
+          <a className="link" href="https://github.com/sagarmodha9-dotcom/civiclens-ai/issues/new" target="_blank" rel="noreferrer">Give feedback</a>
           <span>Built by <a className="link" href="https://www.linkedin.com/in/sagarmodha/" target="_blank" rel="noreferrer">Sagar Modha</a></span>
           {meta && <span>schema v{meta.schema_version ?? 1}</span>}
         </div>
