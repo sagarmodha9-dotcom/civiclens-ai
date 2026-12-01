@@ -28,20 +28,35 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
-      - name: Require a green `tests` workflow for this exact commit
-        # Unit, web build, local browser tests and the security gate must have passed on the commit being deployed. An in-progress
+        with: { fetch-depth: 50 }
+      - name: Require a green `tests` workflow for the code being deployed
+        # Unit, web build, local browser tests and the security gate must have passed on the code being deployed. An in-progress
         # run is waited for (up to 25 min); a failed or missing run blocks the deploy. Nothing reaches Fly/Vercel on red tests.
+        #
+        # The tests workflow itself commits evidence/security/ on top of the commit it tested, and that bot commit gets no tests
+        # run (pushes made with the workflow token do not trigger workflows). Run 46659312316 failed on exactly that. So the gate
+        # walks back over commits that touch ONLY generated evidence (evidence/, docs/demo/, docs/screenshots/) to the newest
+        # commit that changed anything else, and requires the green run on that one. The deployed code is byte-identical; a
+        # commit that touches any other path is never skipped.
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
+          tested="$GITHUB_SHA"
+          while files=$(git diff-tree --no-commit-id --name-only -r "$tested") && [ -n "$files" ] \
+                && ! echo "$files" | grep -qvE '^(evidence/|docs/demo/|docs/screenshots/)'; do
+            parent=$(git rev-parse --verify -q "$tested^") || { echo "::error::no tested commit within the fetched history"; exit 1; }
+            echo "skipping evidence-only commit $tested"
+            tested="$parent"
+          done
+          echo "deploying $GITHUB_SHA; tests must be green on $tested"
           for i in $(seq 1 50); do
-            runs=$(gh run list --workflow tests.yml --commit "$GITHUB_SHA" --json status,conclusion,databaseId -L 5)
+            runs=$(gh run list --workflow tests.yml --commit "$tested" --json status,conclusion,databaseId -L 5)
             n=$(echo "$runs" | python3 -c "import json,sys; print(len(json.load(sys.stdin)))")
-            if [ "$n" = "0" ]; then echo "no tests run for $GITHUB_SHA yet"; sleep 30; continue; fi
+            if [ "$n" = "0" ]; then echo "no tests run for $tested yet"; sleep 30; continue; fi
             state=$(echo "$runs" | python3 -c "
           import json,sys; rs=json.load(sys.stdin)
           done=[r for r in rs if r['status']=='completed']
           print('pending' if len(done)<len(rs) else ('success' if all(r['conclusion']=='success' for r in done) else 'failure'))")
-            echo "tests for $GITHUB_SHA: $state ($runs)"
+            echo "tests for $tested: $state ($runs)"
             case "$state" in
               success) exit 0 ;;
               failure) echo "::error::tests workflow failed for this commit; fix it before deploying"; exit 1 ;;
