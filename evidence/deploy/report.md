@@ -1,6 +1,6 @@
 # Deployment — **FAIL**
 
-GitHub run `46659312316` · commit `01da85d12dbe` · 2026-12-01T14:08:53+00:00 · snapshot ``
+GitHub run `46676459795` · commit `ccda7f1e3e52` · 2026-12-01T15:14:58+00:00 · snapshot ``
 
 - API:  — smoke skipped (healthz ok, snapshot version pinned, DQ pass, X-Snapshot-Version header)
 - Site:  — deploy skipped
