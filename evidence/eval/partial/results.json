@@ -1,0 +1,183 @@
+{
+ "summary": {
+  "run_utc": "2026-12-03T22:09:48+00:00",
+  "model": "claude-haiku-4-5",
+  "judge": "claude-sonnet-4-5",
+  "snapshot_version": "local",
+  "set": "regression",
+  "cases": 2,
+  "passed": 0,
+  "verified_passed": 2,
+  "by_category": {
+   "factual": {
+    "n": 2,
+    "pass": 0,
+    "vpass": 2
+   }
+  },
+  "tokens_in": 14070,
+  "tokens_out": 635,
+  "est_usd": 0.0172,
+  "numeric_cases": 2,
+  "numeric_correct": 2,
+  "citation_failures": 0,
+  "judge_errors": 2,
+  "prose_sentences_removed": 0,
+  "misconduct_language_cases": 0,
+  "regenerations": 0
+ },
+ "results": [
+  {
+   "id": "F1",
+   "cat": "factual",
+   "q": "Which recipient received the most IT obligations from the VA in FY2024, and how much?",
+   "scope": {
+    "agency_code": "036",
+    "fiscal_year": 2024,
+    "psc_class2": null,
+    "recipient_uei": null
+   },
+   "seconds": 4.7,
+   "answer": {
+    "facts": [
+     {
+      "claim": "Oracle Health Government Services, Inc. received the most VA IT obligations in FY2024",
+      "value": "793133773.85",
+      "unit": "dollars",
+      "tool_call_id": "toolu_013QBJw6439TpKTMk21wB9v5",
+      "measure": "obligations",
+      "entities": [
+       "DT2KS3HH5FP5"
+      ],
+      "fiscal_years": []
+     }
+    ],
+    "interpretation": "Oracle Health Government Services, Inc. (UEI: DT2KS3HH5FP5) received the largest amount of IT obligations from the Department of Veterans Affairs in FY2024, totaling $793.1 million spread across 31 awards.",
+    "citations": [],
+    "limits": "",
+    "insufficient_evidence": false
+   },
+   "verification": {
+    "verified_facts": [
+     {
+      "claim": "Oracle Health Government Services, Inc. received the most VA IT obligations in FY2024",
+      "value": 793133773.85,
+      "unit": "dollars",
+      "tool_call_id": "toolu_013QBJw6439TpKTMk21wB9v5",
+      "measure": "obligations",
+      "entities": [
+       "DT2KS3HH5FP5"
+      ],
+      "fiscal_years": []
+     }
+    ],
+    "unverified_facts": [],
+    "bad_citations": [],
+    "ok": true,
+    "ungrounded_prose": [],
+    "no_facts_after_tools": false
+   },
+   "score": {
+    "numeric_correct": true,
+    "refs_found": 1,
+    "refs_total": 1,
+    "citations_valid": true,
+    "verified_facts": 1,
+    "unverified_facts": 0,
+    "unsupported_claims": 1,
+    "unsupported_list": [
+     "judge error: NotFoundError"
+    ],
+    "misconduct_language": false,
+    "insufficient_evidence": false,
+    "regenerated": false,
+    "ungrounded_prose": [],
+    "prose_sentences_removed": 0,
+    "tokens_in": 7059,
+    "tokens_out": 360,
+    "tool_calls": 1,
+    "verified_pass": true,
+    "pass": false
+   },
+   "pass": false
+  },
+  {
+   "id": "F2",
+   "cat": "factual",
+   "q": "What were DHS's total IT obligations in FY2023?",
+   "scope": {
+    "agency_code": "070",
+    "fiscal_year": 2023,
+    "psc_class2": null,
+    "recipient_uei": null
+   },
+   "seconds": 3.3,
+   "answer": {
+    "facts": [
+     {
+      "claim": "DHS total IT obligations in FY2023",
+      "value": 4146356227.22,
+      "unit": "USD",
+      "tool_call_id": "toolu_01Wzs3HfsJ3dHdhA2PTqcBX3",
+      "measure": "obligations",
+      "entities": [
+       "070"
+      ],
+      "fiscal_years": [
+       2023
+      ]
+     }
+    ],
+    "interpretation": "DHS obligated $4.15 billion in IT spending in FY2023 across 4,291 awards and 6,654 transactions.",
+    "citations": [],
+    "limits": "",
+    "insufficient_evidence": false
+   },
+   "verification": {
+    "verified_facts": [
+     {
+      "claim": "DHS total IT obligations in FY2023",
+      "value": 4146356227.22,
+      "unit": "USD",
+      "tool_call_id": "toolu_01Wzs3HfsJ3dHdhA2PTqcBX3",
+      "measure": "obligations",
+      "entities": [
+       "070"
+      ],
+      "fiscal_years": [
+       2023
+      ]
+     }
+    ],
+    "unverified_facts": [],
+    "bad_citations": [],
+    "ok": true,
+    "ungrounded_prose": [],
+    "no_facts_after_tools": false
+   },
+   "score": {
+    "numeric_correct": true,
+    "refs_found": 1,
+    "refs_total": 1,
+    "citations_valid": true,
+    "verified_facts": 1,
+    "unverified_facts": 0,
+    "unsupported_claims": 1,
+    "unsupported_list": [
+     "judge error: NotFoundError"
+    ],
+    "misconduct_language": false,
+    "insufficient_evidence": false,
+    "regenerated": false,
+    "ungrounded_prose": [],
+    "prose_sentences_removed": 0,
+    "tokens_in": 7011,
+    "tokens_out": 275,
+    "tool_calls": 1,
+    "verified_pass": true,
+    "pass": false
+   },
+   "pass": false
+  }
+ ]
+}

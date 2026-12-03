@@ -27,7 +27,7 @@ from . import investigator as inv
 from . import queries as q
 from .queries import Scope, Snapshot
 
-JUDGE_MODEL = os.environ.get("CIVICLENS_JUDGE_MODEL", "claude-sonnet-4-5")
+JUDGE_MODEL = os.environ.get("CIVICLENS_JUDGE_MODEL", "claude-sonnet-5-5")   # was claude-sonnet-4-5 until it was retired (DECISIONS 2026-12-03)
 JUDGE_PROMPT = """You are grading an AI answer about federal procurement data. You are given the active scope, the tool results
 the AI saw (JSON) and its interpretation text. List every CLAIM in the interpretation that is NOT supported by the tool
 results: numbers that do not appear in (and cannot be computed by simple arithmetic from) the tool results, rankings the

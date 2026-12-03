@@ -116,3 +116,13 @@ No reference values, thresholds or tolerances changed.
 - Traces go to the experiment's own storage by default. Unity Catalog trace tables are supported by setting
   `CIVICLENS_MLFLOW_UC_SCHEMA` and a SQL warehouse id, and are not the default because Free Edition setup for them is unverified.
 - `evidence/eval/mlflow.json` stores experiment, run id and trace count, never the workspace host.
+
+## 2026-12-03 — Judge model retired; partial runs get their own folder
+- Eval run 47214219379 (two cases, MLflow smoke test) returned `judge error: NotFoundError` on both cases: the API no longer serves
+  `claude-sonnet-4-5`, the judge model. The judge default is now `claude-sonnet-5-5` (still overridable with `CIVICLENS_JUDGE_MODEL`).
+  Consequence, stated plainly: judge-tier counts from runs after this date are produced by a different judge and are not directly
+  comparable with the October runs. Server-side verification (the primary number) does not involve the judge and is unaffected.
+  The investigator model (`claude-haiku-4-5`) is unchanged.
+- That same two-case run overwrote `evidence/eval/results.*` with a two-case file, because `only` runs wrote to the full set's
+  folder. The release results (run of 2026-10-24, 36/40 verified) are restored from git history unchanged, the two-case run is kept
+  under `evidence/eval/partial/`, and the workflow now writes any run with `only` set to `evidence/eval[/holdout]/partial/`.

@@ -155,8 +155,10 @@ MLFLOW_TRACKING_URI=databricks python -m civiclens_api.evaluate --set regression
 ```
 
 **Evidence status:** implemented and covered by tests against a local MLflow store (one run, a trace per case with tool and
-verify spans, assessments, artifacts). A run logged to the Databricks workspace is recorded in `evidence/eval/mlflow.json`
-(experiment, run id, trace count) once it has been done; until that file exists, treat the Databricks side as not yet run.
+verify spans, assessments, artifacts). A two-case smoke run was logged to the Databricks workspace on 2026-12-03 (eval run
+[47214219379](https://github.com/sagarmodha9-dotcom/civiclens-ai/actions/runs/47214219379); experiment, run id and trace count in
+[`evidence/eval/partial/mlflow.json`](evidence/eval/partial/mlflow.json)). A full 40-case run with MLflow is recorded in
+`evidence/eval/mlflow.json` once it has been done; until that file exists, only the two-case run has been logged to Databricks.
 
 ## Run it
 
