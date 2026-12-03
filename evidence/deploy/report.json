@@ -1,22 +1,36 @@
 {
  "stamp": {
-  "github_run_id": "46676459795",
-  "commit": "ccda7f1e3e52",
-  "utc": "2026-12-01T15:14:58+00:00"
+  "github_run_id": "47212892831",
+  "commit": "ce110eccc75d",
+  "utc": "2026-12-03T22:10:03+00:00"
  },
- "snapshot_version": "",
- "api_url": "",
- "site_url": "",
- "api_smoke": "skipped",
- "web_deploy": "skipped",
- "e2e": "skipped",
+ "snapshot_version": "v20261023-1",
+ "api_url": "https://civiclens-api.fly.dev",
+ "site_url": "https://civiclens-ai-smoky.vercel.app",
+ "api_smoke": "success",
+ "web_deploy": "success",
+ "e2e": "success",
  "e2e_results": {
-  "error": "[Errno 2] No such file or directory: 'e2e-results.json'"
+  "expected": 21,
+  "unexpected": 0,
+  "skipped": 1,
+  "duration_ms": 19646.371
  },
- "pass": false,
- "api_access_checks": {},
- "api_access_outcome": "skipped",
- "demo": "skipped",
+ "pass": true,
+ "api_access_checks": {
+  "cors_rejects_unknown_origin": true,
+  "cors_allows_site": true,
+  "investigate_validates_input_422": true,
+  "unknown_agency_rejected_422": true,
+  "no_write_methods_405": true,
+  "stream_validates_input_422": true,
+  "stream_no_write_methods_405": true,
+  "published_sql_readable": true,
+  "security_headers": true,
+  "rate_limits_advertised": true
+ },
+ "api_access_outcome": "success",
+ "demo": "success",
  "demo_video": "docs/demo/civiclens-demo.mp4",
  "screenshots": [
   "01-overview.png",

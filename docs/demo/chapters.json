@@ -1,36 +1,36 @@
 {
- "recorded_utc": "2026-10-24T17:27:23.087Z",
+ "recorded_utc": "2026-12-03T22:09:35.311Z",
  "chapters": [
   {
    "t": 0,
    "label": "Overview — six agencies, FY2022–FY2026, every number from one published SQL query"
   },
   {
-   "t": 9.2,
+   "t": 9.4,
    "label": "Scope filters live in the URL — Veterans Affairs, FY2025"
   },
   {
-   "t": 15.3,
+   "t": 15.5,
    "label": "Agency Explorer — recipients, PSC mix, year-over-year movers"
   },
   {
-   "t": 20.4,
+   "t": 20.7,
    "label": "Anomaly Lab — flagged awards with score, threshold and peer group"
   },
   {
-   "t": 24.6,
+   "t": 24.9,
    "label": "Why? — the exact comparison behind one flag, traced to raw transactions"
   },
   {
-   "t": 34.8,
+   "t": 35.2,
    "label": "AI Investigator — the model plans, SQL computes, the server verifies every number"
   },
   {
-   "t": 60.1,
+   "t": 60.5,
    "label": "Methodology — the SQL behind each endpoint, reconciliation and anomaly math"
   },
   {
-   "t": 73.4,
+   "t": 73.8,
    "label": "civiclens-ai-smoky.vercel.app · github.com/sagarmodha9-dotcom/civiclens-ai"
   }
  ]
