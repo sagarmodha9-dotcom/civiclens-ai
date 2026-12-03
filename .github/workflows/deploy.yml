@@ -24,7 +24,7 @@ env:
   VERCEL_PROJECT: civiclens-ai
 jobs:
   deploy:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04   # pinned with tests.yml web-e2e: Playwright 1.56 has no browser build for ubuntu 26.04
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4

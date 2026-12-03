@@ -30,7 +30,7 @@ jobs:
     # Browser tests against a LOCAL build on every push/PR (desktop Chrome + Pixel 7 + axe), on a synthetic snapshot, so a UI
     # regression fails here before deploy.yml ever touches production. The gate is the same as the live one: at least 10
     # expected tests must run and none may fail — a run with 0 tests is a failure, not a pass.
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04   # pinned: Playwright 1.56 has no browser build for ubuntu 26.04 (run 46676461271 failed on that)
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
