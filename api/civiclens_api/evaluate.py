@@ -14,6 +14,7 @@ included; nothing here tunes the system on the set.
 from __future__ import annotations
 
 import argparse
+import contextlib
 import datetime as dt
 import json
 import re
@@ -221,6 +222,8 @@ def main() -> int:
     ap.add_argument("--out", default="evidence/eval")
     ap.add_argument("--only", default="", help="comma list of case ids")
     ap.add_argument("--no-judge", action="store_true")
+    ap.add_argument("--mlflow", action="store_true",
+                    help="also log this run to MLflow: one run, one trace per case, verdicts as assessments (see mlflow_log.py)")
     ap.add_argument("--set", dest="which", default="regression", choices=["regression", "holdout"],
                     help="regression = CASES in this file (used while fixing the system); holdout = civiclens_api.holdout.HOLDOUT_CASES, "
                          "designed independently and never used to tune anything; reported separately")
@@ -235,18 +238,26 @@ def main() -> int:
     client = inv._client()
     out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
     only = set(a.only.split(",")) if a.only else None
+    tracker = None
+    if a.mlflow:
+        from .mlflow_log import EvalTracker
+        tracker = EvalTracker(inv, a.which, s.version, None if a.no_judge else JUDGE_MODEL)
     results = []
     for case in cases:
         if only and case["id"] not in only:
             continue
         refs = case["ref"](s, case["scope"])
         t0 = time.time()
-        try:
-            answer, v, tr = inv.ask(s, case["scope"], case["q"], client=client)
-        except Exception as e:  # noqa: BLE001
-            results.append({"id": case["id"], "cat": case["cat"], "q": case["q"], "error": f"{type(e).__name__}: {str(e)[:200]}", "pass": False}); print(case["id"], "ERROR", e); continue
-        judged = {"count": 0, "unsupported": []} if a.no_judge else judge(client, tr.context + tr.tool_log, answer.interpretation, case["scope"])   # the judge sees what the model saw, incl. context records
-        sc = score_case(case, answer, v, tr, refs, judged)
+        with (tracker.case(case) if tracker else contextlib.nullcontext()) as traced:   # MLflow only records; scoring is unchanged
+            try:
+                answer, v, tr = inv.ask(s, case["scope"], case["q"], client=client)
+            except Exception as e:  # noqa: BLE001
+                results.append({"id": case["id"], "cat": case["cat"], "q": case["q"], "error": f"{type(e).__name__}: {str(e)[:200]}", "pass": False}); print(case["id"], "ERROR", e)
+                if traced: traced.done(error=type(e).__name__)
+                continue
+            judged = {"count": 0, "unsupported": []} if a.no_judge else judge(client, tr.context + tr.tool_log, answer.interpretation, case["scope"])   # the judge sees what the model saw, incl. context records
+            sc = score_case(case, answer, v, tr, refs, judged)
+            if traced: traced.done(sc)
         results.append({"id": case["id"], "cat": case["cat"], "q": case["q"], "scope": case["scope"].__dict__, "seconds": round(time.time() - t0, 1),
                         "answer": answer.model_dump(), "verification": v, "score": sc, "pass": sc["pass"]})
         print(f"{case['id']:3} {case['cat']:12} {'PASS' if sc['pass'] else 'FAIL'}  refs {sc['refs_found']}/{sc['refs_total']}  unsupported {sc['unsupported_claims']}  "
@@ -283,6 +294,9 @@ def main() -> int:
     md += ["", "Failures are kept as they happened. Reference values are computed from the snapshot at run time by the same query functions the dashboard uses; "
            "a case passes only if every reference value appears among the facts that survived server-side verification, with matching entities and fiscal years."]
     (out / "results.md").write_text("\n".join(md) + "\n")
+    if tracker:
+        record = tracker.finish(summary, results, out)
+        print(f"mlflow: run {record['run_id']} in experiment {record['experiment']} ({record['traces_logged']} traces) -> {out}/mlflow.json")
     print(f"\n{passed}/{n} pass -> {out}/results.md (est ${summary['est_usd']})")
     return 0
 

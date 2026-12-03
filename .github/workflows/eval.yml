@@ -14,6 +14,13 @@ on:
       set:
         description: "regression (40 cases, used while fixing) or holdout (independent set, never tuned on; reported separately)"
         default: "regression"
+      mlflow:
+        description: "also log the run to MLflow on Databricks (one run, one trace per case, verdicts as assessments)"
+        type: boolean
+        default: false
+      mlflow_experiment:
+        description: "MLflow experiment (absolute workspace path)"
+        default: "/Shared/civiclens-investigator-eval"
 permissions:
   contents: write
   actions: read
@@ -27,6 +34,8 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -e "api[test]" 2>/dev/null || pip install -e "api" pytest
+      - if: inputs.mlflow
+        run: pip install -e "api[mlflow]"
       - name: Download snapshot from the ingest run
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
@@ -47,9 +56,15 @@ jobs:
         env:
           CIVICLENS_SNAPSHOT: ${{ github.workspace }}/build/civiclens.duckdb
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          # MLflow is optional and only records what the evaluation computed. Same workspace credentials as the lakehouse workflows.
+          MLFLOW_TRACKING_URI: ${{ inputs.mlflow && 'databricks' || '' }}
+          DATABRICKS_HOST: ${{ inputs.mlflow && secrets.DATABRICKS_HOST || '' }}
+          DATABRICKS_TOKEN: ${{ inputs.mlflow && secrets.DATABRICKS_TOKEN || '' }}
+          CIVICLENS_MLFLOW_EXPERIMENT: ${{ inputs.mlflow_experiment }}
+          MLFLOW_DISABLE_AGENT_HINT: "1"
         run: |
           sub=""; [ "${{ inputs.set }}" = "holdout" ] && sub="/holdout"
-          python -m civiclens_api.evaluate --set "${{ inputs.set }}" --out "evidence/eval$sub" --only "${{ inputs.only }}"
+          python -m civiclens_api.evaluate --set "${{ inputs.set }}" --out "evidence/eval$sub" --only "${{ inputs.only }}" ${{ inputs.mlflow && '--mlflow' || '' }}
         working-directory: api
         continue-on-error: true
       - name: Commit results
@@ -60,6 +75,6 @@ jobs:
           echo "ingest_run_id=${{ inputs.ingest_run_id }} eval_run_id=${{ github.run_id }} set=${{ inputs.set }} outcome=${{ steps.ev.outcome }}" > "evidence/eval$sub/run.txt"
           # Each set owns only its own files (never the other set's folder); the shared script rebuilds the commit on origin/main on a race.
           scripts/commit_evidence.sh "evidence: investigator evaluation [${{ inputs.set }}] (${{ steps.ev.outcome }}) on snapshot of ingest run ${{ inputs.ingest_run_id }}" \
-            "evidence/eval$sub/results.json" "evidence/eval$sub/results.md" "evidence/eval$sub/run.txt"
+            "evidence/eval$sub/results.json" "evidence/eval$sub/results.md" "evidence/eval$sub/run.txt" "evidence/eval$sub/mlflow.json"
       - if: steps.ev.outcome != 'success'
         run: exit 1

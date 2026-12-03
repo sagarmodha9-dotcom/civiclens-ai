@@ -12,7 +12,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: pip install -e "ingest[test]" -e "lakehouse[test]" -e "api[test]"
+      - run: pip install -e "ingest[test]" -e "lakehouse[test]" -e "api[test,mlflow]"   # mlflow: so tests/test_mlflow_log.py runs instead of skipping
       - run: cd ingest && pytest -q
       - run: cd lakehouse && PYTHONPATH=tests pytest -q
       - run: cd api && pytest -q

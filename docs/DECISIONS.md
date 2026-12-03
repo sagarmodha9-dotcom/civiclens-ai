@@ -105,3 +105,14 @@ Regression 35/40 verified · 34/40 judge; holdout 23/24 · 18/24. Diagnosed from
 - **N6** — a derived share cited a tool id that does not exist; the id remap only recovers facts whose value sits in a row, and a
   share has no row. Left as a model error: inventing a tool id is exactly what verification should refuse.
 No reference values, thresholds or tolerances changed.
+
+## 2026-12-03 — MLflow tracing for the evaluation harness only
+- `evaluate.py --mlflow` logs one MLflow run per evaluation and one trace per case (model turns via `mlflow.anthropic` autologging,
+  `run_tool` and `verify` as spans, the computed verdicts as assessments). It records what `score_case` computed and re-scores
+  nothing; `tests/test_mlflow_log.py` asserts the logged metrics equal `results.json`.
+- Not added to the public API: tracing every visitor question would add a Databricks dependency and latency to the Fly.io
+  service for no reader-visible benefit, and the API's own token/cost ledger already covers production. `main.py` and
+  `investigator.py` do not import mlflow (asserted by a test).
+- Traces go to the experiment's own storage by default. Unity Catalog trace tables are supported by setting
+  `CIVICLENS_MLFLOW_UC_SCHEMA` and a SQL warehouse id, and are not the default because Free Edition setup for them is unverified.
+- `evidence/eval/mlflow.json` stores experiment, run id and trace count, never the workspace host.

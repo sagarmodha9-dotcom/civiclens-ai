@@ -131,6 +131,33 @@ question answered partially) — a model-behaviour limit, not a verifier gap, an
 - Thresholds, tolerances and scoring rules were not relaxed to pass; the two changes to evaluation references are
   recorded in `docs/DECISIONS.md` with the reason.
 
+### MLflow tracing and evaluation (optional)
+
+The evaluation can also be logged to MLflow, so the runs sit where a Databricks team looks for them. `evaluate.py --mlflow`
+records one MLflow run per evaluation and one trace per case:
+
+```
+case C1                       the question, its scope and the verdict
+  ├─ claude messages.create   each model turn (prompt, tool calls, tokens), via mlflow.anthropic autologging
+  ├─ run_tool                 each SQL tool the model called: arguments in, rows out
+  ├─ verify                   the server-side check of every fact against those rows
+  └─ judge                    the second model's unsupported-claim review
+```
+
+The verdicts the evaluation already computes are attached to each trace as assessments (`verified_pass`, `numeric_correct`,
+`citations_valid` from code, `judge_pass` from the LLM judge). The run carries the summary as params and metrics, plus
+`results.json`, `results.md` and a per-case table. MLflow only records: nothing is scored differently, and a test asserts the
+logged metrics equal the committed results. It is used by the evaluation harness only; the public API never imports it.
+
+```bash
+pip install -e "api[mlflow]"
+MLFLOW_TRACKING_URI=databricks python -m civiclens_api.evaluate --set regression --mlflow   # or the eval workflow with mlflow=true
+```
+
+**Evidence status:** implemented and covered by tests against a local MLflow store (one run, a trace per case with tool and
+verify spans, assessments, artifacts). A run logged to the Databricks workspace is recorded in `evidence/eval/mlflow.json`
+(experiment, run id, trace count) once it has been done; until that file exists, treat the Databricks side as not yet run.
+
 ## Run it
 
 ```bash
