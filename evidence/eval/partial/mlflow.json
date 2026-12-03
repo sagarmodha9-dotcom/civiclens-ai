@@ -2,11 +2,11 @@
  "mlflow_version": "3.18.0",
  "experiment": "/Shared/civiclens-investigator-eval",
  "experiment_id": "3006081524913939",
- "run_id": "6ddb860439ce49ff9e09129da81c7368",
+ "run_id": "e69114bc72ed414b9824e8833a68968e",
  "trace_storage": "experiment",
  "traces_logged": 2,
  "cases": 2,
  "set": "regression",
- "run_utc": "2026-12-03T22:09:48+00:00",
+ "run_utc": "2026-12-03T23:35:38+00:00",
  "tracking": "databricks"
 }

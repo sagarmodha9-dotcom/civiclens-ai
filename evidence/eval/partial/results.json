@@ -1,27 +1,27 @@
 {
  "summary": {
-  "run_utc": "2026-12-03T22:09:48+00:00",
+  "run_utc": "2026-12-03T23:35:38+00:00",
   "model": "claude-haiku-4-5",
-  "judge": "claude-sonnet-4-5",
+  "judge": "claude-sonnet-5-5",
   "snapshot_version": "local",
   "set": "regression",
   "cases": 2,
-  "passed": 0,
+  "passed": 2,
   "verified_passed": 2,
   "by_category": {
    "factual": {
     "n": 2,
-    "pass": 0,
+    "pass": 2,
     "vpass": 2
    }
   },
-  "tokens_in": 14070,
-  "tokens_out": 635,
-  "est_usd": 0.0172,
+  "tokens_in": 14036,
+  "tokens_out": 583,
+  "est_usd": 0.017,
   "numeric_cases": 2,
   "numeric_correct": 2,
   "citation_failures": 0,
-  "judge_errors": 2,
+  "judge_errors": 0,
   "prose_sentences_removed": 0,
   "misconduct_language_cases": 0,
   "regenerations": 0
@@ -37,14 +37,14 @@
     "psc_class2": null,
     "recipient_uei": null
    },
-   "seconds": 4.7,
+   "seconds": 5.6,
    "answer": {
     "facts": [
      {
-      "claim": "Oracle Health Government Services, Inc. received the most VA IT obligations in FY2024",
+      "claim": "Oracle Health Government Services, Inc. received the most IT obligations from the VA in FY2024",
       "value": "793133773.85",
       "unit": "dollars",
-      "tool_call_id": "toolu_013QBJw6439TpKTMk21wB9v5",
+      "tool_call_id": "toolu_01SyigZeZvxVdbAXcvoWmm8e",
       "measure": "obligations",
       "entities": [
        "DT2KS3HH5FP5"
@@ -52,7 +52,7 @@
       "fiscal_years": []
      }
     ],
-    "interpretation": "Oracle Health Government Services, Inc. (UEI: DT2KS3HH5FP5) received the largest amount of IT obligations from the Department of Veterans Affairs in FY2024, totaling $793.1 million spread across 31 awards.",
+    "interpretation": "Oracle Health Government Services, Inc. received the highest IT obligations from the Department of Veterans Affairs in FY2024, with $793.1 million across 31 awards.",
     "citations": [],
     "limits": "",
     "insufficient_evidence": false
@@ -60,10 +60,10 @@
    "verification": {
     "verified_facts": [
      {
-      "claim": "Oracle Health Government Services, Inc. received the most VA IT obligations in FY2024",
+      "claim": "Oracle Health Government Services, Inc. received the most IT obligations from the VA in FY2024",
       "value": 793133773.85,
       "unit": "dollars",
-      "tool_call_id": "toolu_013QBJw6439TpKTMk21wB9v5",
+      "tool_call_id": "toolu_01SyigZeZvxVdbAXcvoWmm8e",
       "measure": "obligations",
       "entities": [
        "DT2KS3HH5FP5"
@@ -84,22 +84,20 @@
     "citations_valid": true,
     "verified_facts": 1,
     "unverified_facts": 0,
-    "unsupported_claims": 1,
-    "unsupported_list": [
-     "judge error: NotFoundError"
-    ],
+    "unsupported_claims": 0,
+    "unsupported_list": [],
     "misconduct_language": false,
     "insufficient_evidence": false,
     "regenerated": false,
     "ungrounded_prose": [],
     "prose_sentences_removed": 0,
-    "tokens_in": 7059,
-    "tokens_out": 360,
+    "tokens_in": 7040,
+    "tokens_out": 320,
     "tool_calls": 1,
     "verified_pass": true,
-    "pass": false
+    "pass": true
    },
-   "pass": false
+   "pass": true
   },
   {
    "id": "F2",
@@ -111,14 +109,14 @@
     "psc_class2": null,
     "recipient_uei": null
    },
-   "seconds": 3.3,
+   "seconds": 4.2,
    "answer": {
     "facts": [
      {
-      "claim": "DHS total IT obligations in FY2023",
+      "claim": "DHS IT obligations in FY2023",
       "value": 4146356227.22,
       "unit": "USD",
-      "tool_call_id": "toolu_01Wzs3HfsJ3dHdhA2PTqcBX3",
+      "tool_call_id": "toolu_01XBGE3kGCAThsJDL5DaP5TH",
       "measure": "obligations",
       "entities": [
        "070"
@@ -128,7 +126,7 @@
       ]
      }
     ],
-    "interpretation": "DHS obligated $4.15 billion in IT spending in FY2023 across 4,291 awards and 6,654 transactions.",
+    "interpretation": "The Department of Homeland Security's IT obligations in fiscal year 2023 totaled $4.15 billion across 4,291 awards in 6,654 transactions.",
     "citations": [],
     "limits": "",
     "insufficient_evidence": false
@@ -136,10 +134,10 @@
    "verification": {
     "verified_facts": [
      {
-      "claim": "DHS total IT obligations in FY2023",
+      "claim": "DHS IT obligations in FY2023",
       "value": 4146356227.22,
       "unit": "USD",
-      "tool_call_id": "toolu_01Wzs3HfsJ3dHdhA2PTqcBX3",
+      "tool_call_id": "toolu_01XBGE3kGCAThsJDL5DaP5TH",
       "measure": "obligations",
       "entities": [
        "070"
@@ -162,22 +160,20 @@
     "citations_valid": true,
     "verified_facts": 1,
     "unverified_facts": 0,
-    "unsupported_claims": 1,
-    "unsupported_list": [
-     "judge error: NotFoundError"
-    ],
+    "unsupported_claims": 0,
+    "unsupported_list": [],
     "misconduct_language": false,
     "insufficient_evidence": false,
     "regenerated": false,
     "ungrounded_prose": [],
     "prose_sentences_removed": 0,
-    "tokens_in": 7011,
-    "tokens_out": 275,
+    "tokens_in": 6996,
+    "tokens_out": 263,
     "tool_calls": 1,
     "verified_pass": true,
-    "pass": false
+    "pass": true
    },
-   "pass": false
+   "pass": true
   }
  ]
 }
