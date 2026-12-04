@@ -1,6 +1,6 @@
 # Security gate — **PASS**
 
-GitHub run `47228572209` · commit `8bef38051f77` · 2026-12-03T23:35:06+00:00
+GitHub run `47377558248` · commit `91c574d874d2` · 2026-12-04T16:35:39+00:00
 
 - gitleaks over the full git history (`--log-opts=--all`): 0 finding(s)
 - pip-audit (dependencies of api, lakehouse, ingest; 60 packages audited): 0 vulnerable package(s) 
