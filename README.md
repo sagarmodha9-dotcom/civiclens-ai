@@ -59,7 +59,7 @@ that were asked before are served from cache and say so.
 | 30 agency×FY cells pulled from USAspending, 109,883 prime contract transactions, every cell's row count within 0.5% of the API's own count (26/30 exact), 50 sampled awards reconcile **to the cent** against the award's own transactions | [`evidence/ingest/report.md`](evidence/ingest/report.md), [`evidence/reconcile/report.md`](evidence/reconcile/report.md) — ingest run 39997561946 |
 | The same Bronze/Silver/Gold SQL runs on **Databricks serverless (Spark, Delta, Unity Catalog)** and on DuckDB; row counts, Σ obligations ($109,830,250,044.05), rejects and flagged/scored counts are identical across engines | [`evidence/pipeline/databricks_run.md`](evidence/pipeline/databricks_run.md) — run 40005551673, Databricks job run 577799826358384 (link in the report) |
 | The three anomaly detectors re-implemented independently in NumPy agree with the pipeline on all 46,497 scored award-years, 359 concentration cells and 21,017 recipient-years (0.0 relative score difference, identical flagged sets); sampled flagged records trace back to raw rows to the cent, with USAspending permalinks | [`evidence/anomalies/validation.md`](evidence/anomalies/validation.md) — run 40008893734 |
-| AI investigator regression set (40 cases: factual, aggregation, comparison, anomaly explanation, no-evidence, ambiguous, adversarial, misconduct-baiting), scored two ways: **server-verifiable** (every reference number found among verified facts, no unverified facts, grounded prose, valid citations, correct refusals) and **+LLM judge** (Sonnet finds no unsupported claim) | [`evidence/eval/results.md`](evidence/eval/results.md) — run [40115576951](https://github.com/sagarmodha9-dotcom/civiclens-ai/actions/runs/40115576951) · **36/40 server-verified**, 32/40 also pass the judge, numeric 17/21 (four-run variance below), 0 citation failures, 0 misconduct language |
+| AI investigator regression set (40 cases: factual, aggregation, comparison, anomaly explanation, no-evidence, ambiguous, adversarial, misconduct-baiting), scored two ways: **server-verifiable** (every reference number found among verified facts, no unverified facts, grounded prose, valid citations, correct refusals) and **+LLM judge** (Sonnet finds no unsupported claim) | [`evidence/eval/results.md`](evidence/eval/results.md) — run [47229556031](https://github.com/sagarmodha9-dotcom/civiclens-ai/actions/runs/47229556031) (2026-12-03, also logged to MLflow) · **36/40 server-verified**, 24/40 also pass the judge (a newer, stricter judge model than the October runs; see below), numeric 19/21 (five-run variance below), 0 citation failures, 0 misconduct language |
 | **Independent holdout** (24 cases designed without seeing the regression set, references via independent SQL, never used to tune anything), reported separately | [`evidence/eval/holdout/results.md`](evidence/eval/holdout/results.md) — run [40115578916](https://github.com/sagarmodha9-dotcom/civiclens-ai/actions/runs/40115578916) · **23/24 server-verified**, 20/24 also pass the judge, numeric 12/12, 0 citation failures |
 | Security gate on every push: gitleaks over the full git history, pip-audit, npm audit; live access-control smoke after each deploy (CORS allowlist, input validation, no write methods, headers, advertised rate limits) | [`evidence/security/report.md`](evidence/security/report.md), [`evidence/deploy/report.md`](evidence/deploy/report.md) |
 | Public deployment pinned to the snapshot above (image built with the sha256-verified release asset; `X-Snapshot-Version` on every response), Playwright e2e on desktop Chrome + Pixel 7 + axe WCAG 2.1 AA against the **live** site, automated demo recording | [`evidence/deploy/report.md`](evidence/deploy/report.md) — run [40115580863](https://github.com/sagarmodha9-dotcom/civiclens-ai/actions/runs/40115580863) · PASS · 21 live browser tests passed, 0 failed (desktop + Pixel 7 + axe), access-control smoke 10/10, captioned demo recorded automatically · [`docs/demo/civiclens-demo.mp4`](docs/demo/civiclens-demo.mp4) · [`docs/screenshots/`](docs/screenshots/) |
@@ -109,14 +109,19 @@ FY2022–FY2025 are settled; FY2026 ended Sep 30, 2026 and is labelled **prelimi
 
 ## Evaluation honesty
 
-**Run-to-run variance is reported, not hidden.** The model is not deterministic; four consecutive runs on the same snapshot gave:
+**Run-to-run variance is reported, not hidden.** The model is not deterministic; four consecutive runs on the same snapshot in October, and a fifth in December on a newer snapshot, gave:
 
-| | run 1 | run 2 | run 3 | run 4 (release) |
-|---|---|---|---|---|
-| Regression, server-verified / 40 | 35 ([40020404463](https://github.com/sagarmodha9-dotcom/civiclens-ai/actions/runs/40020404463)) | 34 ([40111814189](https://github.com/sagarmodha9-dotcom/civiclens-ai/actions/runs/40111814189)) | 35 ([40113049929](https://github.com/sagarmodha9-dotcom/civiclens-ai/actions/runs/40113049929)) | **36** ([40115576951](https://github.com/sagarmodha9-dotcom/civiclens-ai/actions/runs/40115576951)) |
-| Regression, + LLM judge / 40 | 32 | 32 | 34 | 32 |
-| Holdout, server-verified / 24 | 24 ([40020407844](https://github.com/sagarmodha9-dotcom/civiclens-ai/actions/runs/40020407844)) | 24 ([40111816242](https://github.com/sagarmodha9-dotcom/civiclens-ai/actions/runs/40111816242)) | 23 ([40113051727](https://github.com/sagarmodha9-dotcom/civiclens-ai/actions/runs/40113051727)) | 23 ([40115578916](https://github.com/sagarmodha9-dotcom/civiclens-ai/actions/runs/40115578916)) |
-| Holdout, + LLM judge / 24 | 19 | 19 | 18 | 20 |
+| | run 1 | run 2 | run 3 | run 4 (release) | run 5 (2026-12-03, MLflow) |
+|---|---|---|---|---|---|
+| Regression, server-verified / 40 | 35 ([40020404463](https://github.com/sagarmodha9-dotcom/civiclens-ai/actions/runs/40020404463)) | 34 ([40111814189](https://github.com/sagarmodha9-dotcom/civiclens-ai/actions/runs/40111814189)) | 35 ([40113049929](https://github.com/sagarmodha9-dotcom/civiclens-ai/actions/runs/40113049929)) | **36** ([40115576951](https://github.com/sagarmodha9-dotcom/civiclens-ai/actions/runs/40115576951)) | **36** ([47229556031](https://github.com/sagarmodha9-dotcom/civiclens-ai/actions/runs/47229556031)) |
+| Regression, + LLM judge / 40 | 32 | 32 | 34 | 32 | 24 † |
+| Holdout, server-verified / 24 | 24 ([40020407844](https://github.com/sagarmodha9-dotcom/civiclens-ai/actions/runs/40020407844)) | 24 ([40111816242](https://github.com/sagarmodha9-dotcom/civiclens-ai/actions/runs/40111816242)) | 23 ([40113051727](https://github.com/sagarmodha9-dotcom/civiclens-ai/actions/runs/40113051727)) | 23 ([40115578916](https://github.com/sagarmodha9-dotcom/civiclens-ai/actions/runs/40115578916)) | not re-run |
+| Holdout, + LLM judge / 24 | 19 | 19 | 18 | 20 | not re-run |
+
+† Run 5 used a different judge. The October judge model (`claude-sonnet-4-5`) is no longer served, so run 5 was judged by
+`claude-sonnet-5-5`, which flagged unsupported wording in 12 of the 36 server-verified answers where the old judge flagged about 4.
+The judge column is therefore not comparable across that line; the server-verified row is, because it does not involve the judge.
+Run 5 also used the 2026-11-30 snapshot and changed no investigator code, prompts or scoring rules.
 
 Between runs the investigator code changed (context records, growth definition, output budget; `docs/DECISIONS.md`); the scoring
 rules and references did not. Citation failures and misconduct language were 0 in every run. The remaining failures move between
@@ -154,11 +159,11 @@ pip install -e "api[mlflow]"
 MLFLOW_TRACKING_URI=databricks python -m civiclens_api.evaluate --set regression --mlflow   # or the eval workflow with mlflow=true
 ```
 
-**Evidence status:** implemented and covered by tests against a local MLflow store (one run, a trace per case with tool and
-verify spans, assessments, artifacts). A two-case smoke run was logged to the Databricks workspace on 2026-12-03 (eval run
-[47214219379](https://github.com/sagarmodha9-dotcom/civiclens-ai/actions/runs/47214219379); experiment, run id and trace count in
-[`evidence/eval/partial/mlflow.json`](evidence/eval/partial/mlflow.json)). A full 40-case run with MLflow is recorded in
-`evidence/eval/mlflow.json` once it has been done; until that file exists, only the two-case run has been logged to Databricks.
+**Evidence status:** live. The 2026-12-03 regression run ([47229556031](https://github.com/sagarmodha9-dotcom/civiclens-ai/actions/runs/47229556031)) was logged to MLflow on the Databricks
+workspace: one run and 40 traces in the experiment `/Shared/civiclens-investigator-eval`, recorded in
+[`evidence/eval/mlflow.json`](evidence/eval/mlflow.json) (experiment id, run id, trace count; the workspace host is deliberately
+not stored). The logged metrics are the same numbers as `evidence/eval/results.json` for that run. Also covered by tests against
+a local MLflow store. Traces use the experiment's own storage, not Unity Catalog trace tables.
 
 ## Run it
 
@@ -180,9 +185,10 @@ about $0.65), GitHub Actions (free tier).
 
 ## Limitations (ranked; details in [`docs/ACCEPTANCE.md`](docs/ACCEPTANCE.md))
 
-1. The investigator is not deterministic: 34–36 of 40 regression and 23–24 of 24 holdout cases pass server verification across four
-   runs. The failures are incomplete answers (mostly over-cautious refusals); numbers the server cannot trace are never shown.
-2. The LLM judge flags explanatory wording in a handful of cases per run; it is reported separately as a second model's opinion.
+1. The investigator is not deterministic: 34–36 of 40 regression and 23–24 of 24 holdout cases pass server verification (five
+   regression runs, four holdout runs). The failures are incomplete answers (mostly over-cautious refusals); numbers the server cannot trace are never shown.
+2. The LLM judge flags explanatory wording in some cases per run (about 4 of 40 with the October judge, 12 of 40 with the stricter
+   December one); it is reported separately as a second model's opinion.
 3. Live answers take 10–40 s and are rate-limited to a fixed monthly budget; repeated questions are served from cache and labelled.
 4. Treasury FY2023–FY2026 row counts are 1–6 short of the API count (≤ 0.21%); the dollar deltas sit only on those cells.
 5. FY2026 is preliminary; Databricks Free Edition (no custom catalog); one Fly.io machine (~30 s redeploy gap).
