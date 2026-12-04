@@ -1,5 +1,5 @@
 {
- "recorded_utc": "2026-12-03T22:09:35.311Z",
+ "recorded_utc": "2026-12-04T20:54:12.091Z",
  "chapters": [
   {
    "t": 0,
@@ -14,23 +14,23 @@
    "label": "Agency Explorer — recipients, PSC mix, year-over-year movers"
   },
   {
-   "t": 20.7,
+   "t": 21.1,
    "label": "Anomaly Lab — flagged awards with score, threshold and peer group"
   },
   {
-   "t": 24.9,
+   "t": 25.5,
    "label": "Why? — the exact comparison behind one flag, traced to raw transactions"
   },
   {
-   "t": 35.2,
+   "t": 35.7,
    "label": "AI Investigator — the model plans, SQL computes, the server verifies every number"
   },
   {
-   "t": 60.5,
+   "t": 61.2,
    "label": "Methodology — the SQL behind each endpoint, reconciliation and anomaly math"
   },
   {
-   "t": 73.8,
+   "t": 74.5,
    "label": "civiclens-ai-smoky.vercel.app · github.com/sagarmodha9-dotcom/civiclens-ai"
   }
  ]
