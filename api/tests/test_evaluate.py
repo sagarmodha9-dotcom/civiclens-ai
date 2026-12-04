@@ -41,6 +41,9 @@ def test_judge_parses_json_inside_prose_and_retries_once():
     assert j == {"unsupported": ["IBM share rose to 60%"], "count": 1}
     j = ev.judge(_Judge(["not json at all", '{"unsupported": [], "count": 0}']), [], "text")
     assert j["count"] == 0 and not j.get("judge_error")
+    # the judge now returns each claim with its kind; every listed claim still counts, and plain strings are still accepted
+    j = ev.judge(_Judge(['{"unsupported": [{"claim": "reflects a strategy shift", "kind": "cause"}, "rose sharply"], "count": 9}']), [], "text")
+    assert j["unsupported"] == ["[cause] reflects a strategy shift", "rose sharply"] and j["count"] == 2
     j = ev.judge(_Judge(["nope", "still nope"]), [], "text")
     assert j.get("judge_error") and j["count"] == 1          # two failures are reported as a judge error, never as a pass
 

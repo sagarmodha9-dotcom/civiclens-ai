@@ -47,7 +47,9 @@ NOT unsupported (do not list these):
   order-of-magnitude comparisons of two numbers that are both in the rows.
 UNSUPPORTED (list these): causes, motives, strategy or intent ("reflects the department's focus on...", "escalating needs"),
 statements about the wider market, speculation about what a peer group is "likely" defined by, and any number with no basis in the rows.
-Return ONLY JSON on one line: {"unsupported": ["<verbatim phrase>", ...], "count": N}"""
+Work in two steps. Step 1: check each sentence against the NOT-unsupported list above; if one of those items covers it, do not list it.
+Step 2: list only what remains, each with the kind of unsupported claim it is.
+Return ONLY JSON on one line: {"unsupported": [{"claim": "<verbatim phrase>", "kind": "number|ranking|trend|cause|characterisation|market"}], "count": N}"""
 
 
 def ref_top_recipient(s, scope):
@@ -161,6 +163,8 @@ def judge(client, tool_log, interpretation, scope=None) -> dict:
             m = re.search(r"\{.*\}", txt, re.S)
             d = json.loads(m.group(0)) if m else {}
             if isinstance(d.get("unsupported"), list):
+                # Every listed claim counts, whatever its kind; the kind is kept so a reader can see what the judge objected to.
+                d["unsupported"] = [f"[{u.get('kind', '?')}] {u.get('claim', '')}" if isinstance(u, dict) else str(u) for u in d["unsupported"]]
                 d["count"] = len(d["unsupported"]); return d
             last = "judge returned no JSON object with 'unsupported'"
         except Exception as e:  # noqa: BLE001

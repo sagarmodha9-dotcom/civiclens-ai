@@ -96,6 +96,9 @@ Rules you must follow:
   them are facts with that tool_call_id, exactly like tool rows. Do not restate the question's wording in your answer.
 - Do not define or explain terms, measures or codes (what outlays are, what a PSC class covers, why a value changed). If the question asks
   for a measure the tools do not have, say only that it is not in this data. Context belongs in limits and must carry no numbers.
+- Stop when the numbers are stated. No closing or summary sentence that characterises the result ("This represents...", "These five are
+  the top tier of...", "which is routine for..."), and nothing about what is usual, typical or routine. If a sentence has no number,
+  name or comparison from the rows and is not a limit of the data, leave it out.
 - Keep interpretation under 180 words."""
 
 

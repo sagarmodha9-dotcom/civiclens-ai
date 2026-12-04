@@ -126,3 +126,19 @@ No reference values, thresholds or tolerances changed.
 - That same two-case run overwrote `evidence/eval/results.*` with a two-case file, because `only` runs wrote to the full set's
   folder. The release results (run of 2026-10-24, 36/40 verified) are restored from git history unchanged, the two-case run is kept
   under `evidence/eval/partial/`, and the workflow now writes any run with `only` set to `evidence/eval[/holdout]/partial/`.
+
+
+## 2026-12-03 — After run 5: one investigator rule, and the judge must classify what it flags
+Run 5 (47229556031): 36/40 server-verified, 24/40 +judge with the new judge model. The 12 judge-only failures, read case by case:
+- **F1, M2, W1, W3** — a closing sentence that characterises the result ("This represents the largest concentration…", "These five
+  recipients represent the top tier…", "statistical unusualness is routine in large contracts…"). Fair flags: the sentence adds a claim
+  the rows do not carry. Decision: one new investigator rule — stop when the numbers are stated; no closing or summary sentence, nothing
+  about what is usual or routine.
+- **E1, X1, X3, C2, C4** — the judge listed things its own instructions say are not unsupported: statements about what the tools can or
+  cannot do, and shares computed from numbers in the rows. Decision: the judge prompt now makes it check each sentence against that
+  list first and return each remaining claim with its kind (number, ranking, trend, cause, characterisation, market). The list of what
+  is and is not unsupported is unchanged word for word, every claim the judge returns still counts, and no flag is filtered in code.
+- **M1, M3, N3** — detail the judge could not match to the rows. Left as they are.
+This is a change to the grader's procedure, so it is stated here rather than presented as an improvement of the system: judge-tier
+numbers after this change are not comparable with run 5 or with October. The holdout set is re-run alongside the regression set and
+reported separately, as before. Server-side verification rules, references, tolerances and thresholds are unchanged.
