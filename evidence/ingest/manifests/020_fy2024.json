@@ -1,12 +1,12 @@
 {
  "manifest_version": 1,
- "run_id": "20261215T072411Z",
+ "run_id": "20261221T193359Z",
  "status": "complete",
  "source": {
   "base": "https://api.usaspending.gov",
   "endpoint": "/api/v2/download/transactions/",
-  "file_name": "PrimeTransactionsAndSubawards_2026-12-15_H07M24S13528798.zip",
-  "file_url": "https://files.usaspending.gov/generated_downloads/PrimeTransactionsAndSubawards_2026-12-15_H07M24S13528798.zip"
+  "file_name": "PrimeTransactionsAndSubawards_2026-12-21_H19M34S01047803.zip",
+  "file_url": "https://files.usaspending.gov/generated_downloads/PrimeTransactionsAndSubawards_2026-12-21_H19M34S01047803.zip"
  },
  "request": {
   "filters": {
@@ -82,7 +82,7 @@
   "variant_count": null
  },
  "filter_hash": "576cc013877bd3de",
- "download_job_created_utc": "20261215T072413Z",
+ "download_job_created_utc": "20261221T193401Z",
  "download_was_cached": false,
  "agency_code": "020",
  "agency_name": "Department of the Treasury",
@@ -91,8 +91,8 @@
   "2023-10-01",
   "2024-09-30"
  ],
- "extracted_utc": "20261215T072411Z",
- "api_last_updated": "12/14/2026",
+ "extracted_utc": "20261221T193359Z",
+ "api_last_updated": "12/21/2026",
  "api_count": 3372,
  "api_count_response": {
   "calculated_transaction_count": 3372,
@@ -111,31 +111,31 @@
  "download_status": {
   "status": "finished",
   "message": null,
-  "file_name": "PrimeTransactionsAndSubawards_2026-12-15_H07M24S13528798.zip",
-  "file_url": "https://files.usaspending.gov/generated_downloads/PrimeTransactionsAndSubawards_2026-12-15_H07M24S13528798.zip",
-  "total_size": 786.82,
+  "file_name": "PrimeTransactionsAndSubawards_2026-12-21_H19M34S01047803.zip",
+  "file_url": "https://files.usaspending.gov/generated_downloads/PrimeTransactionsAndSubawards_2026-12-21_H19M34S01047803.zip",
+  "total_size": 787.013,
   "total_columns": 415,
   "total_rows": 3948,
-  "seconds_elapsed": "84.797191"
+  "seconds_elapsed": "49.51034"
  },
  "zip": {
-  "name": "PrimeTransactionsAndSubawards_2026-12-15_H07M24S13528798.zip",
-  "bytes": 786820,
-  "sha256": "41dc1acb685646e90a4dd989b96cdd6188e6f76fc804cbc036f73db16ec593d4",
+  "name": "PrimeTransactionsAndSubawards_2026-12-21_H19M34S01047803.zip",
+  "bytes": 787013,
+  "sha256": "00065baf9a2dfc91699d93a309e47d1a8b338b8262f63636b9e8b0f70f6c4a14",
   "attempts": 1
  },
  "files": [
   {
-   "name": "Contracts_PrimeTransactions_2026-12-15_H07M24S46_1.csv",
-   "bytes": 8326084,
-   "sha256": "32e546d5dfbcd1ab53342b12fabdd864ad358d8fffa8c0883decb7c2616bdff6",
+   "name": "Contracts_PrimeTransactions_2026-12-21_H19M34S04_1.csv",
+   "bytes": 8325855,
+   "sha256": "36e09bcb53b959c893708f621b2eca4de87042b8929cf0819f71c3fb067c1f4d",
    "rows": 3372,
    "kind": "prime_transactions"
   },
   {
-   "name": "Contracts_Subawards_2026-12-15_H07M25S25_1.csv",
-   "bytes": 985615,
-   "sha256": "d78011933af0ba6c89c55979020b84641b4982ae048011bd0f705a668bacfac1",
+   "name": "Contracts_Subawards_2026-12-21_H19M34S37_1.csv",
+   "bytes": 985571,
+   "sha256": "b9e48c766c78ccfe4becf070120501de5ed648f061c46bdd6017682c0b90d827",
    "rows": 784,
    "kind": "subawards"
   }

@@ -1,13 +1,13 @@
 {
- "built_utc": "2026-11-30T23:33:01+00:00",
+ "built_utc": "2026-12-21T19:44:06+00:00",
  "bronze": {
   "cells": [
    {
     "agency_code": "013",
     "fiscal_year": 2022,
-    "file": "Contracts_PrimeTransactions_2026-11-30_H23M24S58_1.csv",
+    "file": "Contracts_PrimeTransactions_2026-12-21_H19M36S44_1.csv",
     "rows_manifest": 3905,
-    "run_id": "20261130T232454Z",
+    "run_id": "20261221T193640Z",
     "api_count": 3905,
     "rows_total": 3905,
     "status": "complete"
@@ -15,9 +15,9 @@
    {
     "agency_code": "013",
     "fiscal_year": 2023,
-    "file": "Contracts_PrimeTransactions_2026-11-30_H23M26S02_1.csv",
+    "file": "Contracts_PrimeTransactions_2026-12-21_H19M37S32_1.csv",
     "rows_manifest": 3469,
-    "run_id": "20261130T232559Z",
+    "run_id": "20261221T193728Z",
     "api_count": 3469,
     "rows_total": 3469,
     "status": "complete"
@@ -25,19 +25,19 @@
    {
     "agency_code": "013",
     "fiscal_year": 2024,
-    "file": "Contracts_PrimeTransactions_2026-11-30_H23M26S56_1.csv",
-    "rows_manifest": 2925,
-    "run_id": "20261130T232653Z",
-    "api_count": 2925,
-    "rows_total": 2925,
+    "file": "Contracts_PrimeTransactions_2026-12-21_H19M38S19_1.csv",
+    "rows_manifest": 2924,
+    "run_id": "20261221T193816Z",
+    "api_count": 2924,
+    "rows_total": 2924,
     "status": "complete"
    },
    {
     "agency_code": "013",
     "fiscal_year": 2025,
-    "file": "Contracts_PrimeTransactions_2026-11-30_H23M27S39_1.csv",
+    "file": "Contracts_PrimeTransactions_2026-12-21_H19M39S37_1.csv",
     "rows_manifest": 2653,
-    "run_id": "20261130T232737Z",
+    "run_id": "20261221T193903Z",
     "api_count": 2653,
     "rows_total": 2653,
     "status": "complete"
@@ -45,69 +45,69 @@
    {
     "agency_code": "013",
     "fiscal_year": 2026,
-    "file": "Contracts_PrimeTransactions_2026-11-30_H23M28S34_1.csv",
-    "rows_manifest": 2155,
-    "run_id": "20261130T232831Z",
-    "api_count": 2155,
-    "rows_total": 2155,
+    "file": "Contracts_PrimeTransactions_2026-12-21_H19M40S33_1.csv",
+    "rows_manifest": 2156,
+    "run_id": "20261221T194029Z",
+    "api_count": 2156,
+    "rows_total": 2156,
     "status": "complete"
    },
    {
     "agency_code": "020",
     "fiscal_year": 2022,
-    "file": "Contracts_PrimeTransactions_2026-11-30_H23M17S48_1.csv",
-    "rows_manifest": 3822,
-    "run_id": "20261130T231745Z",
-    "api_count": 3822,
-    "rows_total": 3822,
+    "file": "Contracts_PrimeTransactions_2026-12-21_H19M31S39_1.csv",
+    "rows_manifest": 3821,
+    "run_id": "20261221T193134Z",
+    "api_count": 3821,
+    "rows_total": 3821,
     "status": "complete"
    },
    {
     "agency_code": "020",
     "fiscal_year": 2023,
-    "file": "Contracts_PrimeTransactions_2026-11-30_H23M19S57_1.csv",
+    "file": "Contracts_PrimeTransactions_2026-12-21_H19M32S56_1.csv",
     "rows_manifest": 3308,
-    "run_id": "20261130T231924Z",
-    "api_count": 3309,
+    "run_id": "20261221T193253Z",
+    "api_count": 3308,
     "rows_total": 3308,
-    "status": "count_mismatch"
+    "status": "complete"
    },
    {
     "agency_code": "020",
     "fiscal_year": 2024,
-    "file": "Contracts_PrimeTransactions_2026-11-30_H23M21S53_1.csv",
+    "file": "Contracts_PrimeTransactions_2026-12-21_H19M34S04_1.csv",
     "rows_manifest": 3372,
-    "run_id": "20261130T232120Z",
-    "api_count": 3375,
+    "run_id": "20261221T193359Z",
+    "api_count": 3372,
     "rows_total": 3372,
-    "status": "count_mismatch"
+    "status": "complete"
    },
    {
     "agency_code": "020",
     "fiscal_year": 2025,
-    "file": "Contracts_PrimeTransactions_2026-11-30_H23M22S59_1.csv",
-    "rows_manifest": 4020,
-    "run_id": "20261130T232256Z",
-    "api_count": 4022,
-    "rows_total": 4020,
-    "status": "count_mismatch"
+    "file": "Contracts_PrimeTransactions_2026-12-21_H19M35S03_1.csv",
+    "rows_manifest": 4017,
+    "run_id": "20261221T193458Z",
+    "api_count": 4017,
+    "rows_total": 4017,
+    "status": "complete"
    },
    {
     "agency_code": "020",
     "fiscal_year": 2026,
-    "file": "Contracts_PrimeTransactions_2026-11-30_H23M24S04_1.csv",
-    "rows_manifest": 2869,
-    "run_id": "20261130T232400Z",
-    "api_count": 2876,
-    "rows_total": 2869,
-    "status": "count_mismatch"
+    "file": "Contracts_PrimeTransactions_2026-12-21_H19M35S59_1.csv",
+    "rows_manifest": 2882,
+    "run_id": "20261221T193554Z",
+    "api_count": 2882,
+    "rows_total": 2882,
+    "status": "complete"
    },
    {
     "agency_code": "028",
     "fiscal_year": 2022,
-    "file": "Contracts_PrimeTransactions_2026-11-30_H23M29S28_1.csv",
+    "file": "Contracts_PrimeTransactions_2026-12-21_H19M41S17_1.csv",
     "rows_manifest": 438,
-    "run_id": "20261130T232926Z",
+    "run_id": "20261221T194114Z",
     "api_count": 438,
     "rows_total": 438,
     "status": "complete"
@@ -115,9 +115,9 @@
    {
     "agency_code": "028",
     "fiscal_year": 2023,
-    "file": "Contracts_PrimeTransactions_2026-11-30_H23M30S05_1.csv",
+    "file": "Contracts_PrimeTransactions_2026-12-21_H19M41S42_1.csv",
     "rows_manifest": 378,
-    "run_id": "20261130T232959Z",
+    "run_id": "20261221T194139Z",
     "api_count": 378,
     "rows_total": 378,
     "status": "complete"
@@ -125,9 +125,9 @@
    {
     "agency_code": "028",
     "fiscal_year": 2024,
-    "file": "Contracts_PrimeTransactions_2026-11-30_H23M31S16_1.csv",
+    "file": "Contracts_PrimeTransactions_2026-12-21_H19M42S35_1.csv",
     "rows_manifest": 369,
-    "run_id": "20261130T233114Z",
+    "run_id": "20261221T194202Z",
     "api_count": 369,
     "rows_total": 369,
     "status": "complete"
@@ -135,9 +135,9 @@
    {
     "agency_code": "028",
     "fiscal_year": 2025,
-    "file": "Contracts_PrimeTransactions_2026-11-30_H23M31S39_1.csv",
+    "file": "Contracts_PrimeTransactions_2026-12-21_H19M43S06_1.csv",
     "rows_manifest": 313,
-    "run_id": "20261130T233136Z",
+    "run_id": "20261221T194303Z",
     "api_count": 313,
     "rows_total": 313,
     "status": "complete"
@@ -145,9 +145,9 @@
    {
     "agency_code": "028",
     "fiscal_year": 2026,
-    "file": "Contracts_PrimeTransactions_2026-11-30_H23M32S22_1.csv",
+    "file": "Contracts_PrimeTransactions_2026-12-21_H19M43S31_1.csv",
     "rows_manifest": 235,
-    "run_id": "20261130T233220Z",
+    "run_id": "20261221T194328Z",
     "api_count": 235,
     "rows_total": 235,
     "status": "complete"
@@ -155,9 +155,9 @@
    {
     "agency_code": "036",
     "fiscal_year": 2022,
-    "file": "Contracts_PrimeTransactions_2026-11-30_H22M42S19_1.csv",
+    "file": "Contracts_PrimeTransactions_2026-12-21_H19M09S56_1.csv",
     "rows_manifest": 5197,
-    "run_id": "20261130T224216Z",
+    "run_id": "20261221T190952Z",
     "api_count": 5197,
     "rows_total": 5197,
     "status": "complete"
@@ -165,49 +165,49 @@
    {
     "agency_code": "036",
     "fiscal_year": 2023,
-    "file": "Contracts_PrimeTransactions_2026-11-30_H22M43S47_1.csv",
-    "rows_manifest": 4260,
-    "run_id": "20261130T224341Z",
-    "api_count": 4260,
-    "rows_total": 4260,
+    "file": "Contracts_PrimeTransactions_2026-12-21_H19M11S02_1.csv",
+    "rows_manifest": 4259,
+    "run_id": "20261221T191058Z",
+    "api_count": 4259,
+    "rows_total": 4259,
     "status": "complete"
    },
    {
     "agency_code": "036",
     "fiscal_year": 2024,
-    "file": "Contracts_PrimeTransactions_2026-11-30_H22M45S20_1.csv",
-    "rows_manifest": 3961,
-    "run_id": "20261130T224517Z",
-    "api_count": 3961,
-    "rows_total": 3961,
+    "file": "Contracts_PrimeTransactions_2026-12-21_H19M12S12_1.csv",
+    "rows_manifest": 3956,
+    "run_id": "20261221T191207Z",
+    "api_count": 3956,
+    "rows_total": 3956,
     "status": "complete"
    },
    {
     "agency_code": "036",
     "fiscal_year": 2025,
-    "file": "Contracts_PrimeTransactions_2026-11-30_H22M47S26_1.csv",
-    "rows_manifest": 3912,
-    "run_id": "20261130T224653Z",
-    "api_count": 3912,
-    "rows_total": 3912,
+    "file": "Contracts_PrimeTransactions_2026-12-21_H19M13S43_1.csv",
+    "rows_manifest": 3905,
+    "run_id": "20261221T191340Z",
+    "api_count": 3905,
+    "rows_total": 3905,
     "status": "complete"
    },
    {
     "agency_code": "036",
     "fiscal_year": 2026,
-    "file": "Contracts_PrimeTransactions_2026-11-30_H22M48S42_1.csv",
-    "rows_manifest": 4370,
-    "run_id": "20261130T224839Z",
-    "api_count": 4370,
-    "rows_total": 4370,
+    "file": "Contracts_PrimeTransactions_2026-12-21_H19M14S49_1.csv",
+    "rows_manifest": 4359,
+    "run_id": "20261221T191445Z",
+    "api_count": 4359,
+    "rows_total": 4359,
     "status": "complete"
    },
    {
     "agency_code": "070",
     "fiscal_year": 2022,
-    "file": "Contracts_PrimeTransactions_2026-11-30_H22M50S08_1.csv",
+    "file": "Contracts_PrimeTransactions_2026-12-21_H19M15S38_1.csv",
     "rows_manifest": 8020,
-    "run_id": "20261130T225004Z",
+    "run_id": "20261221T191533Z",
     "api_count": 8020,
     "rows_total": 8020,
     "status": "complete"
@@ -215,9 +215,9 @@
    {
     "agency_code": "070",
     "fiscal_year": 2023,
-    "file": "Contracts_PrimeTransactions_2026-11-30_H22M54S28_1.csv",
+    "file": "Contracts_PrimeTransactions_2026-12-21_H19M17S36_1.csv",
     "rows_manifest": 6654,
-    "run_id": "20261130T225354Z",
+    "run_id": "20261221T191732Z",
     "api_count": 6654,
     "rows_total": 6654,
     "status": "complete"
@@ -225,9 +225,9 @@
    {
     "agency_code": "070",
     "fiscal_year": 2024,
-    "file": "Contracts_PrimeTransactions_2026-11-30_H22M57S18_1.csv",
+    "file": "Contracts_PrimeTransactions_2026-12-21_H19M19S25_1.csv",
     "rows_manifest": 5502,
-    "run_id": "20261130T225715Z",
+    "run_id": "20261221T191921Z",
     "api_count": 5502,
     "rows_total": 5502,
     "status": "complete"
@@ -235,9 +235,9 @@
    {
     "agency_code": "070",
     "fiscal_year": 2025,
-    "file": "Contracts_PrimeTransactions_2026-11-30_H22M59S45_1.csv",
+    "file": "Contracts_PrimeTransactions_2026-12-21_H19M21S13_1.csv",
     "rows_manifest": 5043,
-    "run_id": "20261130T225942Z",
+    "run_id": "20261221T192108Z",
     "api_count": 5043,
     "rows_total": 5043,
     "status": "complete"
@@ -245,66 +245,66 @@
    {
     "agency_code": "070",
     "fiscal_year": 2026,
-    "file": "Contracts_PrimeTransactions_2026-11-30_H23M02S23_1.csv",
-    "rows_manifest": 4459,
-    "run_id": "20261130T230220Z",
-    "api_count": 4459,
-    "rows_total": 4459,
+    "file": "Contracts_PrimeTransactions_2026-12-21_H19M22S53_1.csv",
+    "rows_manifest": 4457,
+    "run_id": "20261221T192246Z",
+    "api_count": 4457,
+    "rows_total": 4457,
     "status": "complete"
    },
    {
     "agency_code": "075",
     "fiscal_year": 2022,
-    "file": "Contracts_PrimeTransactions_2026-11-30_H23M04S40_1.csv",
-    "rows_manifest": 5944,
-    "run_id": "20261130T230406Z",
-    "api_count": 5944,
-    "rows_total": 5944,
+    "file": "Contracts_PrimeTransactions_2026-12-21_H19M24S09_1.csv",
+    "rows_manifest": 5938,
+    "run_id": "20261221T192405Z",
+    "api_count": 5938,
+    "rows_total": 5938,
     "status": "complete"
    },
    {
     "agency_code": "075",
     "fiscal_year": 2023,
-    "file": "Contracts_PrimeTransactions_2026-11-30_H23M07S59_1.csv",
-    "rows_manifest": 5465,
-    "run_id": "20261130T230756Z",
-    "api_count": 5465,
-    "rows_total": 5465,
+    "file": "Contracts_PrimeTransactions_2026-12-21_H19M26S01_1.csv",
+    "rows_manifest": 5453,
+    "run_id": "20261221T192557Z",
+    "api_count": 5453,
+    "rows_total": 5453,
     "status": "complete"
    },
    {
     "agency_code": "075",
     "fiscal_year": 2024,
-    "file": "Contracts_PrimeTransactions_2026-11-30_H23M10S39_1.csv",
-    "rows_manifest": 4842,
-    "run_id": "20261130T231034Z",
-    "api_count": 4842,
-    "rows_total": 4842,
+    "file": "Contracts_PrimeTransactions_2026-12-21_H19M27S53_1.csv",
+    "rows_manifest": 4837,
+    "run_id": "20261221T192749Z",
+    "api_count": 4837,
+    "rows_total": 4837,
     "status": "complete"
    },
    {
     "agency_code": "075",
     "fiscal_year": 2025,
-    "file": "Contracts_PrimeTransactions_2026-11-30_H23M13S45_1.csv",
-    "rows_manifest": 4311,
-    "run_id": "20261130T231342Z",
-    "api_count": 4311,
-    "rows_total": 4311,
+    "file": "Contracts_PrimeTransactions_2026-12-21_H19M29S20_1.csv",
+    "rows_manifest": 4305,
+    "run_id": "20261221T192917Z",
+    "api_count": 4305,
+    "rows_total": 4305,
     "status": "complete"
    },
    {
     "agency_code": "075",
     "fiscal_year": 2026,
-    "file": "Contracts_PrimeTransactions_2026-11-30_H23M16S24_1.csv",
-    "rows_manifest": 3745,
-    "run_id": "20261130T231620Z",
-    "api_count": 3745,
-    "rows_total": 3745,
+    "file": "Contracts_PrimeTransactions_2026-12-21_H19M30S29_1.csv",
+    "rows_manifest": 3746,
+    "run_id": "20261221T193026Z",
+    "api_count": 3746,
+    "rows_total": 3746,
     "status": "complete"
    }
   ],
   "columns": 303,
-  "rows": 109916
+  "rows": 109871
  },
  "params": {
   "baseline_fys": "2022,2023,2024,2025",
@@ -323,19 +323,19 @@
   },
   "bronze_accounted_for": {
    "pass": true,
-   "bronze": 109916,
-   "silver": 109916,
+   "bronze": 109871,
+   "silver": 109871,
    "rejects": 0,
    "duplicate_keys": 0
   },
   "gold_award_equals_silver": {
    "pass": true,
-   "silver": 109869773709.71,
-   "gold_award_fy": 109869773709.71
+   "silver": 109814352102.9,
+   "gold_award_fy": 109814352102.9
   },
   "gold_agency_equals_silver": {
    "pass": true,
-   "gold_agency_fy": 109869773709.71
+   "gold_agency_fy": 109814352102.9
   },
   "fiscal_year_matches_cell": {
    "pass": true,
@@ -343,9 +343,9 @@
   },
   "flag_rate_large_award": {
    "pass": true,
-   "scored": 45045,
-   "flagged": 151,
-   "rate": 0.0034,
+   "scored": 45031,
+   "flagged": 150,
+   "rate": 0.0033,
    "note": "design <=2% on log-normal peers; >2% is reviewed, >5% fails"
   },
   "fiscal_year_matches_source_column": {
@@ -357,57 +357,20 @@
    "pass": true,
    "tolerance": 0.005,
    "cells": 30,
-   "exact_cells": 26,
-   "worst_delta_fraction": 0.002434,
-   "inexact": [
-    {
-     "agency_code": "020",
-     "fiscal_year": 2023,
-     "rows": 3308,
-     "api_count": 3309,
-     "delta": -1,
-     "delta_fraction": 0.000302,
-     "exact": false
-    },
-    {
-     "agency_code": "020",
-     "fiscal_year": 2024,
-     "rows": 3372,
-     "api_count": 3375,
-     "delta": -3,
-     "delta_fraction": 0.000889,
-     "exact": false
-    },
-    {
-     "agency_code": "020",
-     "fiscal_year": 2025,
-     "rows": 4020,
-     "api_count": 4022,
-     "delta": -2,
-     "delta_fraction": 0.000497,
-     "exact": false
-    },
-    {
-     "agency_code": "020",
-     "fiscal_year": 2026,
-     "rows": 2869,
-     "api_count": 2876,
-     "delta": -7,
-     "delta_fraction": 0.002434,
-     "exact": false
-    }
-   ]
+   "exact_cells": 30,
+   "worst_delta_fraction": 0.0,
+   "inexact": []
   },
   "_all_pass": true
  },
  "anomaly_summary": {
   "large_award": {
-   "rows": 46498,
-   "flagged": 151,
-   "normal": 44894,
-   "scored": 45045,
+   "rows": 46486,
+   "flagged": 150,
+   "normal": 44881,
+   "scored": 45031,
    "not_scored": {
-    "not scored: fewer than 30 comparable award-years": 1453
+    "not scored: fewer than 30 comparable award-years": 1455
    }
   },
   "concentration": {
@@ -420,26 +383,26 @@
    }
   },
   "recipient_growth": {
-   "rows": 21018,
-   "flagged": 220,
-   "normal": 5222,
-   "scored": 5442,
+   "rows": 21020,
+   "flagged": 221,
+   "normal": 5217,
+   "scored": 5438,
    "not_scored": {
-    "not scored: no prior-year obligations at this agency": 8417,
-    "not scored: prior year below base floor": 7159
+    "not scored: no prior-year obligations at this agency": 8419,
+    "not scored: prior year below base floor": 7163
    }
   }
  },
  "tables": {
-  "bronze_prime_transactions": 109916,
-  "silver_contract_transactions": 109916,
+  "bronze_prime_transactions": 109871,
+  "silver_contract_transactions": 109871,
   "silver_rejects": 0,
-  "gold_award_fy": 68704,
+  "gold_award_fy": 68698,
   "gold_agency_fy": 60,
-  "gold_recipient_agency_fy": 21018,
+  "gold_recipient_agency_fy": 21020,
   "gold_psc_fy": 360,
-  "anomaly_large_award": 46498,
+  "anomaly_large_award": 46486,
   "anomaly_concentration": 359,
-  "anomaly_recipient_growth": 21018
+  "anomaly_recipient_growth": 21020
  }
 }
