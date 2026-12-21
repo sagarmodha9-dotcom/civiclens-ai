@@ -1,10 +1,10 @@
 {
  "stamp": {
-  "snapshot_version": "unpublished build 2026-11-30T23:33:01+00:00 (ingest run 46529637581)",
-  "snapshot_sha256": "6f86d6e10485a3b5",
-  "utc": "2026-11-30T23:34:31+00:00",
-  "commit": "9d3f73d7fa42",
-  "github_run_id": "46537778321",
+  "snapshot_version": "unpublished build 2026-12-21T19:44:06+00:00 (ingest run 50877158385)",
+  "snapshot_sha256": "a0f3b33ffe276335",
+  "utc": "2026-12-21T19:47:45+00:00",
+  "commit": "8c66c9c4998b",
+  "github_run_id": "50884237968",
   "params": {
    "baseline_fys": "2022,2023,2024,2025",
    "min_peer_n": 30,
@@ -21,18 +21,18 @@
  "recomputation": [
   {
    "detector": "large_award",
-   "rows_pipeline": 46498,
-   "rows_recomputed": 46498,
-   "rows_compared": 46498,
-   "flagged_pipeline": 151,
-   "flagged_recomputed": 151,
+   "rows_pipeline": 46486,
+   "rows_recomputed": 46486,
+   "rows_compared": 46486,
+   "flagged_pipeline": 150,
+   "flagged_recomputed": 150,
    "flagged_sets_identical": true,
    "status_mismatches": 0,
-   "max_relative_score_diff": 2.6645352591003757e-15,
+   "max_relative_score_diff": 4.122392026139821e-15,
    "rows_only_in_pipeline": 0,
    "rows_only_in_recompute": 0,
    "pass": true,
-   "table_rows": 46498,
+   "table_rows": 46486,
    "award_years_with_two_rows": 39
   },
   {
@@ -44,18 +44,18 @@
    "flagged_recomputed": 94,
    "flagged_sets_identical": true,
    "status_mismatches": 0,
-   "max_relative_score_diff": 6.502475585573173e-16,
+   "max_relative_score_diff": 6.746241755762244e-16,
    "rows_only_in_pipeline": 0,
    "rows_only_in_recompute": 0,
    "pass": true
   },
   {
    "detector": "recipient_growth",
-   "rows_pipeline": 21018,
-   "rows_recomputed": 21018,
-   "rows_compared": 21018,
-   "flagged_pipeline": 220,
-   "flagged_recomputed": 220,
+   "rows_pipeline": 21020,
+   "rows_recomputed": 21020,
+   "rows_compared": 21020,
+   "flagged_pipeline": 221,
+   "flagged_recomputed": 221,
    "flagged_sets_identical": true,
    "status_mismatches": 0,
    "max_relative_score_diff": 0.0,
@@ -111,7 +111,7 @@
      -4097154.54
     ]
    ],
-   "permalink": "https://www.usaspending.gov/award/CONT_AWD_36C10B20F0069_3600_NNG15SD72B_8000/",
+   "permalink": "localhost:3000/award/CONT_AWD_36C10B20F0069_3600_NNG15SD72B_8000/",
    "pass": true
   },
   {
@@ -153,11 +153,11 @@
     ],
     [
      2024,
-     0.0
+     41447792.16
     ],
     [
      2024,
-     41447792.16
+     0.0
     ],
     [
      2025,
@@ -168,7 +168,7 @@
      36028357.35
     ]
    ],
-   "permalink": "https://www.usaspending.gov/award/CONT_AWD_SS001730048_2800_GS35F110DA_4732/",
+   "permalink": "localhost:3000/award/CONT_AWD_SS001730048_2800_GS35F110DA_4732/",
    "pass": true
   },
   {
@@ -217,7 +217,7 @@
      144489460.45
     ]
    ],
-   "permalink": "https://www.usaspending.gov/award/CONT_AWD_1332KP23CNEEJ0001_1330_-NONE-_-NONE-/",
+   "permalink": "localhost:3000/award/CONT_AWD_1332KP23CNEEJ0001_1330_-NONE-_-NONE-/",
    "pass": true
   },
   {
@@ -266,7 +266,7 @@
      -2759829.23
     ]
    ],
-   "permalink": "https://www.usaspending.gov/award/CONT_AWD_2032H521F00374_2050_47QTCK18D0044_4732/",
+   "permalink": "localhost:3000/award/CONT_AWD_2032H521F00374_2050_47QTCK18D0044_4732/",
    "pass": true
   },
   {
@@ -311,7 +311,7 @@
      -1419187.43
     ]
    ],
-   "permalink": "https://www.usaspending.gov/award/CONT_AWD_70T03022F7667N011_7013_47QTCK18D0009_4732/",
+   "permalink": "localhost:3000/award/CONT_AWD_70T03022F7667N011_7013_47QTCK18D0009_4732/",
    "pass": true
   },
   {
@@ -364,26 +364,7 @@
      18000682.34
     ]
    ],
-   "permalink": "https://www.usaspending.gov/award/CONT_AWD_75N92022F00065_7529_GS00F029DA_4732/",
-   "pass": true
-  },
-  {
-   "detector": "concentration",
-   "agency": "Social Security Administration",
-   "psc_class2": "DK",
-   "fiscal_year": 2023,
-   "cell_total": 41273166.58,
-   "silver_total_positive_recipients": 41273166.58,
-   "n_recipients": 1,
-   "n_recipients_silver": 1,
-   "hhi": 10000.0,
-   "hhi_from_silver": 10000.0,
-   "top_share": 100.0,
-   "top_recipient": "FOUR POINTS TECHNOLOGY, L.L.C.",
-   "top_recipient_from_silver": "FOUR POINTS TECHNOLOGY, L.L.C.",
-   "top_recipient_silver_obligations": 41273166.58,
-   "prior_hhi": 10000.0,
-   "hhi_change": 0.0,
+   "permalink": "localhost:3000/award/CONT_AWD_75N92022F00065_7529_GS00F029DA_4732/",
    "pass": true
   },
   {
@@ -444,6 +425,25 @@
    "pass": true
   },
   {
+   "detector": "concentration",
+   "agency": "Social Security Administration",
+   "psc_class2": "DK",
+   "fiscal_year": 2023,
+   "cell_total": 41273166.58,
+   "silver_total_positive_recipients": 41273166.58,
+   "n_recipients": 1,
+   "n_recipients_silver": 1,
+   "hhi": 10000.0,
+   "hhi_from_silver": 10000.0,
+   "top_share": 100.0,
+   "top_recipient": "FOUR POINTS TECHNOLOGY, L.L.C.",
+   "top_recipient_from_silver": "FOUR POINTS TECHNOLOGY, L.L.C.",
+   "top_recipient_silver_obligations": 41273166.58,
+   "prior_hhi": 10000.0,
+   "hhi_change": 0.0,
+   "pass": true
+  },
+  {
    "detector": "recipient_growth",
    "recipient": "AT&T ENTERPRISES, LLC",
    "agency": "Department of Veterans Affairs",
@@ -462,14 +462,14 @@
      "piid": "36C10A20F0309",
      "obligations": 302630735.78,
      "award_type_code": "C",
-     "permalink": "https://www.usaspending.gov/award/CONT_AWD_36C10A20F0309_3600_GS00Q17NSD3000_4732/"
+     "permalink": "localhost:3000/award/CONT_AWD_36C10A20F0309_3600_GS00Q17NSD3000_4732/"
     },
     {
      "award_key": "CONT_AWD_36C10A19F0321_3600_GS00Q17NSD3000_4732",
      "piid": "36C10A19F0321",
      "obligations": 3624569.36,
      "award_type_code": "C",
-     "permalink": "https://www.usaspending.gov/award/CONT_AWD_36C10A19F0321_3600_GS00Q17NSD3000_4732/"
+     "permalink": "localhost:3000/award/CONT_AWD_36C10A19F0321_3600_GS00Q17NSD3000_4732/"
     }
    ],
    "pass": true
@@ -493,14 +493,14 @@
      "piid": "36C10B26F0287",
      "obligations": 221952278.4,
      "award_type_code": "C",
-     "permalink": "https://www.usaspending.gov/award/CONT_AWD_36C10B26F0287_3600_NNG15SD26B_8000/"
+     "permalink": "localhost:3000/award/CONT_AWD_36C10B26F0287_3600_NNG15SD26B_8000/"
     },
     {
      "award_key": "CONT_AWD_36C10B26F0436_3600_NNG15SD26B_8000",
      "piid": "36C10B26F0436",
      "obligations": 9441132.0,
      "award_type_code": "C",
-     "permalink": "https://www.usaspending.gov/award/CONT_AWD_36C10B26F0436_3600_NNG15SD26B_8000/"
+     "permalink": "localhost:3000/award/CONT_AWD_36C10B26F0436_3600_NNG15SD26B_8000/"
     }
    ],
    "pass": true
@@ -524,14 +524,14 @@
      "piid": "36C10B24F0365",
      "obligations": 209172487.38,
      "award_type_code": "C",
-     "permalink": "https://www.usaspending.gov/award/CONT_AWD_36C10B24F0365_3600_47QTCA24D0013_4732/"
+     "permalink": "localhost:3000/award/CONT_AWD_36C10B24F0365_3600_47QTCA24D0013_4732/"
     },
     {
      "award_key": "CONT_AWD_36C10B26F0125_3600_47QTCA24D0013_4732",
      "piid": "36C10B26F0125",
      "obligations": 24959446.56,
      "award_type_code": "C",
-     "permalink": "https://www.usaspending.gov/award/CONT_AWD_36C10B26F0125_3600_47QTCA24D0013_4732/"
+     "permalink": "localhost:3000/award/CONT_AWD_36C10B26F0125_3600_47QTCA24D0013_4732/"
     }
    ],
    "pass": true
@@ -555,14 +555,14 @@
      "piid": "2032H325F00025",
      "obligations": 197640415.45,
      "award_type_code": "C",
-     "permalink": "https://www.usaspending.gov/award/CONT_AWD_2032H325F00025_2001_NNG15SC05B_8000/"
+     "permalink": "localhost:3000/award/CONT_AWD_2032H325F00025_2001_NNG15SC05B_8000/"
     },
     {
      "award_key": "CONT_AWD_2032H523F00083_2050_NNG15SC65B_8000",
      "piid": "2032H523F00083",
      "obligations": 25564229.14,
      "award_type_code": "C",
-     "permalink": "https://www.usaspending.gov/award/CONT_AWD_2032H523F00083_2050_NNG15SC65B_8000/"
+     "permalink": "localhost:3000/award/CONT_AWD_2032H523F00083_2050_NNG15SC65B_8000/"
     }
    ],
    "pass": true
